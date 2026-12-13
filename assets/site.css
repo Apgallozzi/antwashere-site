@@ -7,7 +7,7 @@
   --ink-2:#15382F;      /* slightly lighter panel */
   --bone:#F2F5F3;       /* main text - cool off-white */
   --muted:#FF9FD6;      /* small print - pink */
-  --accent:#FF5A1F;     /* the orange */
+  --accent:#FF4D18;     /* the orange - brighter, redder */
   --line:#15382F;       /* hairlines */
   --display:"Helvetica Neue",Helvetica,Arial,sans-serif;
   --max:1180px;         /* page width */
@@ -21,7 +21,7 @@ a{color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
 .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
-.label{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.label{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
 .rule{height:1px;background:var(--line);border:0;margin:0}
 h1,h2{font-weight:900;letter-spacing:-.045em;margin:0;line-height:.86;text-transform:uppercase}
 
@@ -54,7 +54,7 @@ header nav a:hover,header nav a[aria-current=page]{color:var(--bone)}
 .head{padding:clamp(30px,5vw,52px) 0 clamp(16px,2.5vw,26px);display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap}
 .head .side{color:var(--accent);margin-bottom:8px}
 .head h2{font-size:clamp(30px,7vw,72px)}
-.head .more{margin-left:auto;text-decoration:none;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);border-bottom:1px solid var(--accent);padding-bottom:3px}
+.head .more{margin-left:auto;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);border-bottom:1px solid var(--accent);padding-bottom:3px}
 
 /* ---------- scaled thumbnail row -------------------------------------
    Each tile's width is set inline from the painting's real width, so the
@@ -66,7 +66,7 @@ header nav a:hover,header nav a[aria-current=page]{color:var(--bone)}
 .piece .info{display:block;padding-top:10px;border-top:1px solid var(--line);margin-top:10px}
 .piece .nm{display:block;font-size:13px;font-weight:900;letter-spacing:-.01em;text-transform:uppercase;line-height:1.15}
 .piece .dt{display:block;font-size:11px;color:var(--muted);padding-top:3px}
-.piece .no{display:block;font-size:10px;letter-spacing:.18em;color:var(--accent);padding-top:4px}
+.piece .no{display:block;font-size:10px;font-weight:700;letter-spacing:.18em;color:var(--accent);padding-top:4px}
 /* on a device with a real cursor the details stay hidden until hover */
 @media (hover:hover){
   .piece .info{opacity:0;transform:translateY(-4px);transition:opacity .18s ease,transform .18s ease}
@@ -106,7 +106,7 @@ figcaption{padding-top:14px}
 
 /* ---------- contact ---------- */
 .contact{padding-bottom:clamp(50px,9vw,110px);display:grid;gap:14px;max-width:460px}
-.contact a{text-decoration:none;border:1px solid var(--line);padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.contact a{text-decoration:none;border:1px solid var(--line);padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
 .contact a:hover{border-color:var(--bone)}
 .contact a span:last-child{color:var(--accent)}
 
