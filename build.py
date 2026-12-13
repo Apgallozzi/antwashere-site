@@ -75,7 +75,7 @@ if WIP:
     </div>
   </section>"""
 
-home = head("ANT WAS HERE", "ANT WAS HERE. Original paintings about existing. Garland, Texas.") + f"""
+home = head("ANT WAS HERE", "ANT WAS HERE. Original paintings about existing. Lewisville, Texas.") + f"""
   <section class="hero">
     <div class="wrap">
       <h1>Ant<br>Was<br>Here</h1>
@@ -87,7 +87,7 @@ home = head("ANT WAS HERE", "ANT WAS HERE. Original paintings about existing. Ga
     <hr class="rule">
     <div class="wrap"><div class="stamp">
       <span class="label">Original paintings</span>
-      <span class="label">Garland, Texas</span>
+      <span class="label">Lewisville, Texas</span>
       <span class="label">Acrylic</span>
     </div></div>
   </section>
@@ -123,7 +123,7 @@ home = head("ANT WAS HERE", "ANT WAS HERE. Original paintings about existing. Ga
       </div>
       <div class="artist" style="grid-template-columns:1fr">
         <div>
-          <p>Before I painted, I served: Navy, the Naval Academy, then the Marine Corps as an intelligence officer and company commander. Now I paint in acrylic from Garland, Texas.</p>
+          <p>Before I painted, I served: Navy, the Naval Academy, then the Marine Corps as an intelligence officer and company commander. Now I paint in acrylic from Lewisville, Texas.</p>
           <p><a class="inquire" href="about.html">Read more &rarr;</a></p>
         </div>
       </div>
@@ -159,14 +159,14 @@ works_page = head("Works &middot; ANT WAS HERE", "Every finished painting by ANT
 """ + foot()
 
 # ---------- about ----------
-about_page = head("About &middot; ANT WAS HERE", "About ANT. Paintings about existing, made in Garland, Texas.") + """
+about_page = head("About &middot; ANT WAS HERE", "About ANT. Paintings about existing, made in Lewisville, Texas.") + """
   <section>
     <div class="wrap">
       <div class="head"><div><div class="label side">Side B</div><h2>The Artist</h2></div></div>
       <div class="artist">
         <img src="art/portrait-chest-b.webp" alt="ANT">
         <div>
-          <p>Before I painted, I served: Navy, the Naval Academy, then the Marine Corps as an intelligence officer and company commander. Now I paint in acrylic from Garland, Texas.</p>
+          <p>Before I painted, I served: Navy, the Naval Academy, then the Marine Corps as an intelligence officer and company commander. Now I paint in acrylic from Lewisville, Texas.</p>
           <p>I, ANT, am here because I have no other choice. I'm compelled to create. It's my purpose, and I've finally accepted that.</p>
           <p class="facts">U.S. Navy veteran. U.S. Naval Academy graduate, Bachelor of Science, Operations Research. U.S. Marine Corps Captain: intelligence officer and company commander.</p>
           <p><a class="inquire" href="contact.html">Get in touch &rarr;</a></p>
