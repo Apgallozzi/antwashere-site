@@ -61,6 +61,7 @@ def tile(w, depth=0):
 
 # ---------- home ----------
 hero_art = WORKS[0]
+hero_b = WORKS[3] if len(WORKS) > 3 else WORKS[-1]
 wip_block = ""
 if WIP:
     wip_block = f"""
@@ -79,7 +80,7 @@ home = head("ANT WAS HERE", "ANT WAS HERE. Original paintings about existing. Ga
     <div class="wrap">
       <h1>Ant<br>Was<br>Here</h1>
       <div class="hero-row">
-        <figure class="hero-me"><img src="art/portrait-chest-b.webp" alt="ANT"></figure>
+        <figure class="hero-me"><img src="{hero_b['img']}" alt="{html.escape(hero_b['title'])}"></figure>
         <figure class="hero-art"><img src="{hero_art['img']}" alt="{html.escape(hero_art['title'])}"></figure>
       </div>
     </div>
@@ -120,8 +121,7 @@ home = head("ANT WAS HERE", "ANT WAS HERE. Original paintings about existing. Ga
         <div><div class="label side">Side B</div><h2>The Artist</h2></div>
         <a class="more" href="about.html">About &rarr;</a>
       </div>
-      <div class="artist">
-        <img src="art/portrait-chest-b.webp" alt="ANT">
+      <div class="artist" style="grid-template-columns:1fr">
         <div>
           <p>Before I painted, I served: Navy, the Naval Academy, then the Marine Corps as an intelligence officer and company commander. Now I paint in acrylic from Garland, Texas.</p>
           <p><a class="inquire" href="about.html">Read more &rarr;</a></p>
