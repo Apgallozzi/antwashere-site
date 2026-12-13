@@ -3,12 +3,12 @@
    Change a value here and it changes everywhere on every page.
    ======================================================================= */
 :root{
-  --ink:#071C18;        /* page background - very dark emerald */
-  --ink-2:#0B2620;      /* slightly lighter panel */
-  --bone:#F4F4F1;       /* main text */
+  --ink:#061A17;        /* page background - near-black teal */
+  --ink-2:#15382F;      /* slightly lighter panel */
+  --bone:#F2F5F3;       /* main text - cool off-white */
   --muted:#8FA8A0;      /* small print */
   --accent:#FF5A1F;     /* the orange */
-  --line:#16352E;       /* hairlines */
+  --line:#15382F;       /* hairlines */
   --display:"Helvetica Neue",Helvetica,Arial,sans-serif;
   --max:1180px;         /* page width */
   --scale-base:210px;   /* widest thumbnail = widest painting */
