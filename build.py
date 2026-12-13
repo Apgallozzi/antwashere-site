@@ -79,7 +79,7 @@ home = head("ANT WAS HERE", "ANT WAS HERE. Original paintings about existing. Ga
     <div class="wrap">
       <h1>Ant<br>Was<br>Here</h1>
       <div class="hero-row">
-        <figure class="hero-me"><img src="art/portrait-waist.webp" alt="ANT"></figure>
+        <figure class="hero-me"><img src="art/portrait-chest.webp" alt="ANT"></figure>
         <figure class="hero-art"><img src="{hero_art['img']}" alt="{html.escape(hero_art['title'])}"></figure>
       </div>
     </div>
@@ -121,7 +121,7 @@ home = head("ANT WAS HERE", "ANT WAS HERE. Original paintings about existing. Ga
         <a class="more" href="about.html">About &rarr;</a>
       </div>
       <div class="artist">
-        <img src="art/portrait-waist.webp" alt="ANT">
+        <img src="art/portrait-chest.webp" alt="ANT">
         <div>
           <p>Before I painted, I served: Navy, the Naval Academy, then the Marine Corps as an intelligence officer and company commander. Now I paint in acrylic from Garland, Texas.</p>
           <p><a class="inquire" href="about.html">Read more &rarr;</a></p>
@@ -164,7 +164,7 @@ about_page = head("About &middot; ANT WAS HERE", "About ANT. Paintings about exi
     <div class="wrap">
       <div class="head"><div><div class="label side">Side B</div><h2>The Artist</h2></div></div>
       <div class="artist">
-        <img src="art/portrait-waist.webp" alt="ANT">
+        <img src="art/portrait-chest.webp" alt="ANT">
         <div>
           <p>Before I painted, I served: Navy, the Naval Academy, then the Marine Corps as an intelligence officer and company commander. Now I paint in acrylic from Garland, Texas.</p>
           <p>I, ANT, am here because I have no other choice. I'm compelled to create. It's my purpose, and I've finally accepted that.</p>
