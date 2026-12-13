@@ -1,0 +1,11 @@
+{
+  "works": [
+    {"slug":"the-fool","title":"The Fool","no":"0001","medium":"Acrylic on canvas","w":20,"h":16,"year":"2024","status":"available","img":"art/the-fool.webp"},
+    {"slug":"the-sky-is-burning","title":"The Sky Is Burning","no":"0002","medium":"Acrylic on canvas","w":14,"h":11,"year":"","status":"available","img":"art/sky-burning.webp"},
+    {"slug":"trouble","title":"I Have A Need to Find Trouble…","no":"0004","medium":"Acrylic on canvas board","w":16,"h":14,"year":"","status":"available","img":"art/trouble.webp"},
+    {"slug":"burn-out","title":"Burn Out","no":"0007","medium":"Acrylic on canvas","w":24,"h":18,"year":"","status":"available","img":"art/burn-out-2.webp"},
+    {"slug":"self-portrait-2","title":"Self Portrait #2: Dizygotic","no":"0008","medium":"Acrylic on canvas","w":12,"h":10,"year":"","status":"available","img":"art/self-portrait-2.webp"},
+    {"slug":"embracing-uncertainty","title":"Embracing Uncertainty","no":"0006","medium":"Acrylic","w":24,"h":18,"year":"","status":"private","img":"art/embracing.webp"}
+  ],
+  "wip": []
+}
